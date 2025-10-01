@@ -1,0 +1,17 @@
+# build
+build/
+*.o
+*.exe
+*.out
+*.d
+
+# ignore assembler outputs only next to inputs (allow expected/)
+examples/inputs/*.ob
+examples/inputs/*.ent
+examples/inputs/*.ext
+examples/inputs/*.mcr
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
