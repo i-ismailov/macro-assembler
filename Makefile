@@ -98,12 +98,10 @@ test-all-cmd: $(BIN)
 	)
 	@echo All test-all-cmd comparisons done.
 
-# format (אם יש לך clang-format)
 .PHONY: fmt
 fmt:
 	@for %%f in ($(SRCS)) do if exist "%%f" clang-format -i "%%f" || echo skipping clang-format
 
-# אריזה להגשה
 PKG = macro-assembler-$(shell date +%Y%m%d)
 .PHONY: pack
 pack:
